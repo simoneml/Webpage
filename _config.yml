@@ -83,7 +83,15 @@ contact_description: My available methods of contact if you want to reach out.
 show_photography_card: true
 photography_title: Gallery
 photography_description: I like to take pictures of my adventures and things that catch my eye.
-
+photography_images:
+  - image: /assets/img/DuckKeyboard.jpg
+  - image: /assets/img/GirlsInAviation.jpg
+    caption: Girls in Aviation Day at the National Naval Aviation Museum
+  - image: /assets/img/JazzSkeletons.jpg
+  - image: /assets/img/NashvilleWindowView.jpg
+    caption: Taken from a window at the Country Music Hall of Fame in Nashville, TN
+  - image: /assets/img/OverlookingWaterfall1.jpg
+    
 # GITHUB-METADATA
 # Set this to your forked repository
 # > e.g. <user>/<user>.github.io
