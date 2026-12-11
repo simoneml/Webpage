@@ -1,6 +1,7 @@
 ### VALUES YOU SHOULD CHANGE ###
 
 # GENERAL SITE SETTINGS
+baseurl: "/Webpage"
 # title: This will be displayed as the website's name in your browser tab.
 title: Simone Landry
 # description: This will be meta HTML tag content. This can be ignored.
