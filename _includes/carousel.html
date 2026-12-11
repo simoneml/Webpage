@@ -29,7 +29,7 @@
         <div class="carousel__track">
           <ul>
             {% for item in site.photography_images %}
-            <li class="carousel__slide" style="background-image: url('{{ item.image | relative_url }}');"></li>
+            <li class="carousel__slide" style="background-image: url('{{ item.image | prepend: site.baseurl }}');"></li>
             {% endfor %}
           </ul>
         </div>
