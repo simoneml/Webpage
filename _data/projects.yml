@@ -25,4 +25,5 @@
   tags:
     - tag: Modeling
     - tag: Statistics
-    - tag: TimeSeries
+    - tag: Time Series
+    - tag: R Markdown
