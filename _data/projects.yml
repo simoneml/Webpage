@@ -23,6 +23,6 @@
   descr: "The report from my Undergraduate Proseminar.  Mathematics majors at the University of West Florida are required to design and execute their own research project to graduate.  I attempted to model the height of Elevemile Creek in the Pensacola, FL area as a function of environmental factors."
   demo: https://drive.google.com/file/d/1RHg3IN4CWqzbUPE7IG_HXlcjJuRB79Nr/view?usp=drive_link
   tags:
-    - Modeling
-    - Statistics
-    - TimeSeries
+    - tag: Modeling
+    - tag: Statistics
+    - tag: TimeSeries
