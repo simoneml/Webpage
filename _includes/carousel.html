@@ -2,13 +2,13 @@
 <p class="description" data-aos="fade-down">{{site.photography_description}}</p>
 {% assign letterstring = "a,b,c,d,e,f,g,h,i,j,k,l,m,n" %}
 {% assign letters = letterstring | split: ',' %}
-{% assign number = include.number | minus: 1 %}
+{% assign number = include.number | default: 1 | minus: 1 %}
 <div class="carousel__holder">
     <div id="carousel{{ number }}" class="carousel">
         {% for item in site.photography_images %}
           <input class="carousel__activator" type="radio" name="carousel{{ number }}" id="{{ number }}{{ letters[forloop.index0] }}" {% if forloop.first %}checked="checked"{% endif %} />
         {% endfor %}
-        {% for item in site.photography_images.images %}
+        {% for item in site.photography_images %}
           {% if forloop.index == forloop.length %}
             {% assign nextindex = 0 %}
           {% else %}
@@ -29,7 +29,7 @@
         <div class="carousel__track">
           <ul>
             {% for item in site.photography_images %}
-            <li class="carousel__slide" style="background-image: url('{{ item.image }}');"></li>
+            <li class="carousel__slide" style="background-image: url('{{ item.image | relative_url }}');"></li>
             {% endfor %}
           </ul>
         </div>
@@ -42,15 +42,12 @@
 </div>
 
 <style>
-<style>
 .carousel__holder {
   width: 100%;
   position: relative;
   padding-bottom: {{ include.height | default: 50 }}{{ include.unit | default: '%' }};
   margin: 1rem 0 1rem;
 }
-
-
 .carousel {
   height: 100%;
   width: 100%;
@@ -99,7 +96,6 @@
   border-width: 5px 5px 0 0;
   border-style: solid;
   border-color: #fafafa;
-  opacity: 0.35;
   opacity: 1;
   outline: 0;
   z-index: 3;
@@ -180,7 +176,7 @@
 .carousel__indicator {
   background-color: #fafafa;
 }
-{% for item in page.carousels[0].images %}
+{% for item in site.photography_images %}
 .carousel__slide:nth-of-type({{ forloop.index }}),
 .carousel--thumb .carousel__indicators .carousel__indicator:nth-of-type({{ forloop.index }}) {
   background-size: cover;
